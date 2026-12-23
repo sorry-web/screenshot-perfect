@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- The envelope (`src/components/ui/le-invite-scroll-to-unwrap.tsx`) is a vendored 21st.dev component kept as `@ts-nocheck`; customise it with small targeted edits and the `LETTER_CSS` override block, not rewrites. Why: its motion is hand-authored.
+- It is loaded with `React.lazy` inside `<ClientOnly>` and its textures come from same-origin Lovable assets. Why: it needs WebGL and CORS-readable images.
+- Letter copy lives in `src/components/letter/letter-content.ts`. Why: wording changes without touching layout.
