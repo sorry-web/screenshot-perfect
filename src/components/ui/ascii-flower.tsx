@@ -1,5 +1,6 @@
-import posterAsset from "@/assets/ascii-flower-poster.webp.asset.json";
-import videoAsset from "@/assets/ascii-flower.mp4.asset.json";
+// Served from public/ so the page works on any host, not only on Lovable.
+const VIDEO_URL = "/letter-media/ascii-flower.mp4";
+const POSTER_URL = "/letter-media/ascii-flower-poster.webp";
 
 // AsciiArt — "ascii flower" by @daschinmoyy21 (21st.dev), baked to a looping video.
 // One <video> that fills its parent; purely decorative.
@@ -7,8 +8,8 @@ export function AsciiArt({ className }: { className?: string }) {
   return (
     <video
       className={className}
-      src={videoAsset.url}
-      poster={posterAsset.url}
+      src={VIDEO_URL}
+      poster={POSTER_URL}
       autoPlay
       loop
       muted
